@@ -16,7 +16,7 @@ composeuitest = "1.8.0-alpha04"
 jewelstandalone = "0.31.0-252.27409"
 skikoAwtRuntimeAll = "0.9.22"
 mockk = "1.13.13"
-coroutinesTest = "1.10.1"
+coroutinesTest = "1.10.2"
 
 # MCP and Ktor
 mcp = "0.7.4"
